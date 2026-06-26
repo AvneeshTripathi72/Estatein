@@ -241,6 +241,7 @@ ul {
 }
 
 .footer-brand .subscribe {
+  position: relative;
   display: flex;
   gap: 10px;
   margin-top: 24px;
@@ -319,14 +320,43 @@ ul {
   border-top: 1px solid var(--border-color);
 }
 
+.faq-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-card p {
+  flex-grow: 1;
+  margin-bottom: 24px;
+  color: var(--text-gray);
+  line-height: 1.6;
+}
+
+.faq-card h4 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
 .cta-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-image: url('data:image/svg+xml;utf8,<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="%23262626" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)" /></svg>');
+  background-color: #141414;
+  background-image: url("data:image/svg+xml,%3Csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='grid' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Cpath d='M 40 0 L 0 0 0 40' fill='none' stroke='%23262626' stroke-width='1'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23grid)' /%3E%3C/svg%3E");
   padding: 60px;
   border-radius: var(--border-radius-lg);
   border: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-content::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 100% 100%, rgba(112, 59, 247, 0.15) 0%, transparent 50%);
+  pointer-events: none;
 }
 
 .cta-text {

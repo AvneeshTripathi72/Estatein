@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon - Estatein</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <style>
+    .coming-soon-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 60vh;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .coming-soon-icon {
+      font-size: 64px;
+      margin-bottom: 24px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .coming-soon-container h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      background: linear-gradient(90deg, #FFFFFF, #999999);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .coming-soon-container p {
+      color: var(--text-gray);
+      font-size: 18px;
+      max-width: 600px;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .coming-soon-container h1 {
+        font-size: 36px;
+      }
+      .coming-soon-container p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="16" fill="#703BF7"/>
+          <rect x="10" y="10" width="12" height="12" fill="white"/>
+        </svg>
+        Estatein
+      </div>
+      
+      <button class="mobile-menu-btn">☰</button>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="#" class="nav-link">Properties</a></li>
+        <li><a href="#" class="nav-link">Services</a></li>
+      </ul>
+      
+      <a href="#" class="btn btn-secondary">Contact Us</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="coming-soon-container">
+      <div class="coming-soon-icon">🚀</div>
+      <h1>Coming Soon</h1>
+      <p>We are working hard behind the scenes to bring you something amazing. This page is currently under construction and will be available very soon!</p>
+      <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="16" fill="#703BF7"/>
+            <rect x="10" y="10" width="12" height="12" fill="white"/>
+          </svg>
+          Estatein
+        </div>
+        <div class="subscribe">
+          <input type="email" placeholder="Enter Your Email">
+          <button class="btn btn-secondary">✈</button>
+        </div>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-column">
+          <h4>Home</h4>
+          <ul>
+            <li><a href="#">Hero Section</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Properties</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">FAQ's</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Our Works</a></li>
+            <li><a href="#">How It Works</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Our Clients</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Categories</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Valuation Mastery</a></li>
+            <li><a href="#">Strategic Marketing</a></li>
+            <li><a href="#">Negotiation Wizardry</a></li>
+            <li><a href="#">Closing Success</a></li>
+            <li><a href="#">Property Management</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div>©2023 Estatein. All Rights Reserved. &nbsp;&nbsp; Terms & Conditions</div>
+      <div class="social-links">
+        <a href="#" class="social-link">F</a>
+        <a href="#" class="social-link">L</a>
+        <a href="#" class="social-link">T</a>
+        <a href="#" class="social-link">Y</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

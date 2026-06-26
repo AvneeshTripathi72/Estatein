@@ -7,7 +7,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
   <style>
-    /* Specific Home Page Styles */
     .hero-section {
       display: flex;
       align-items: center;
@@ -91,17 +90,20 @@
     
     .hero-badge {
       position: absolute;
-      top: 100px;
-      left: -70px;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
       width: 140px;
       height: 140px;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="%231A1A1A" stroke="%23262626"/><text x="50" y="55" font-family="Arial" font-size="20" fill="%23FFFFFF" text-anchor="middle">↗</text><path id="curve" d="M 15 50 A 35 35 0 1 1 85 50 A 35 35 0 1 1 15 50" fill="transparent"/><text fill="%23FFFFFF" font-size="8"><textPath href="%23curve" startOffset="10%">Discover Your Dream Property •</textPath></text></svg>');
-      background-size: cover;
-      animation: spin 20s linear infinite;
       z-index: 10;
     }
 
     @keyframes spin { 100% { transform: rotate(360deg); } }
+    
+    .spin-text {
+      transform-origin: 70px 70px;
+      animation: spin 20s linear infinite;
+    }
     
     /* Features Banner */
     .features-banner {
@@ -360,6 +362,7 @@
         height: 100px;
         top: -10px;
         left: -10px;
+        transform: none;
       }
 
       .property-bottom {
@@ -376,8 +379,7 @@
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="header">
+    <header class="header">
     <div class="container">
       <div class="logo">
         <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -400,8 +402,7 @@
   </header>
 
   <main class="container">
-    <!-- Hero Section -->
-    <section class="hero-section">
+        <section class="hero-section">
       <div class="hero-content">
         <h1>Discover Your Dream Property with Estatein</h1>
         <p>Your journey to finding the perfect property begins here. Explore our listings to find the home that matches your dreams.</p>
@@ -428,26 +429,24 @@
       </div>
       
       <div class="hero-image-wrapper" style="position: relative; display: flex; align-items: stretch; z-index: 1; padding-left: 70px;">
-        <div class="hero-badge" style="position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 140px; height: 140px; z-index: 10;">
+        <div class="hero-badge">
           <svg viewBox="0 0 140 140" width="100%" height="100%" style="background-color: var(--card-bg); border-radius: 50%; border: 1px solid var(--border-color);">
-            <!-- Inner circle -->
-            <circle cx="70" cy="70" r="30" fill="none" stroke="#262626" />
-            <!-- Arrow -->
-            <path d="M 65 75 L 75 65 M 68 65 L 75 65 L 75 72" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            <!-- Text path -->
-            <path id="circleTextPath" d="M 20 70 A 50 50 0 1 1 120 70 A 50 50 0 1 1 20 70" fill="none" />
-            <!-- Text -->
-            <text fill="#ffffff" font-size="12" font-weight="500" letter-spacing="3">
-              <textPath href="#circleTextPath" startOffset="5%">Discover Your Dream Property ✨</textPath>
-            </text>
+                        <circle cx="70" cy="70" r="30" fill="none" stroke="#262626" />
+                        <path d="M 65 75 L 75 65 M 68 65 L 75 65 L 75 72" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            
+            <g class="spin-text">
+                            <path id="circleTextPath" d="M 20 70 A 50 50 0 1 1 120 70 A 50 50 0 1 1 20 70" fill="none" />
+                            <text fill="#ffffff" font-size="12" font-weight="500" letter-spacing="3">
+                <textPath href="#circleTextPath" startOffset="5%">Discover Your Dream Property ✨</textPath>
+              </text>
+            </g>
           </svg>
         </div>
         <div class="hero-image" style="width: 100%; border-radius: var(--border-radius-lg); background: url('hero_image.png') center/cover;"></div>
       </div>
     </section>
 
-    <!-- Features Banner -->
-    <section class="features-banner">
+        <section class="features-banner">
       <div class="feature-item">
         <div class="feature-arrow">↗</div>
         <div class="feature-icon">🏠</div>
@@ -470,8 +469,7 @@
       </div>
     </section>
 
-    <!-- Featured Properties -->
-    <section class="section-wrapper">
+        <section class="section-wrapper">
       <div class="section-top">
         <div class="section-header">
           <h2 class="section-title">Featured Properties</h2>
@@ -482,8 +480,7 @@
       
       <div class="section-content">
         <div class="properties-grid">
-        <!-- Property 1 -->
-        <div class="card property-card">
+                <div class="card property-card">
           <div class="property-image" style="background: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
           <h3 class="property-title">Seaside Serenity Villa</h3>
           <p class="property-desc">A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood... <a href="#" style="color:var(--text-white);">Read More</a></p>
@@ -501,8 +498,7 @@
           </div>
         </div>
         
-        <!-- Property 2 -->
-        <div class="card property-card">
+                <div class="card property-card">
           <div class="property-image" style="background: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
           <h3 class="property-title">Metropolitan Haven</h3>
           <p class="property-desc">A chic and fully-furnished 2-bedroom apartment with panoramic city views... <a href="#" style="color:var(--text-white);">Read More</a></p>
@@ -520,8 +516,7 @@
           </div>
         </div>
         
-        <!-- Property 3 -->
-        <div class="card property-card">
+                <div class="card property-card">
           <div class="property-image" style="background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
           <h3 class="property-title">Rustic Retreat Cottage</h3>
           <p class="property-desc">An elegant 3-bedroom, 2.5-bathroom townhouse in a gated community... <a href="#" style="color:var(--text-white);">Read More</a></p>
@@ -549,8 +544,7 @@
       </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="section-wrapper">
+        <section class="section-wrapper">
       <div class="section-top">
         <div class="section-header">
           <h2 class="section-title">What Our Clients Say</h2>
@@ -608,8 +602,7 @@
       </div>
     </section>
 
-    <!-- FAQs -->
-    <section class="section-wrapper">
+        <section class="section-wrapper">
       <div class="section-top">
         <div class="section-header">
           <h2 class="section-title">Frequently Asked Questions</h2>
@@ -646,8 +639,7 @@
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta-section">
+        <section class="cta-section">
       <div class="container">
         <div class="cta-content">
           <div class="cta-text">
